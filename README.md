@@ -49,6 +49,9 @@ My interests include AI Agents, LLMs, enterprise architecture, cloud-native deve
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3178C6?style=for-the-badge\&logo=python\&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-3178C6?style=for-the-badge\&logo=flutter\&logoColor=white)
+![ReactNative](https://img.shields.io/badge/ReactNative-3178C6?style=for-the-badge\&logo=reactnative\&logoColor=white)
 
 ## Frontend
 
@@ -63,7 +66,7 @@ My interests include AI Agents, LLMs, enterprise architecture, cloud-native deve
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
-
+![Nest.js](https://img.shields.io/badge/Nest.js-000000?style=for-the-badge\&logo=nest\&logoColor=white)
 ## Database
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
