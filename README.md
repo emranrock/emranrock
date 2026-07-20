@@ -4,9 +4,9 @@
 
 > Building scalable software, AI-powered applications, enterprise systems, and automation solutions.
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&label=Profile%20Views\&color=0e75b6\&style=flat)
-![GitHub followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers\&style=social)
-![GitHub User's stars](https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?affiliations=OWNER\&style=social)
+![Profile Views](https://komarev.com/ghpvc/?username=emranrock\&label=Profile%20Views\&color=0e75b6\&style=flat)
+![GitHub followers](https://img.shields.io/github/followers/emranrock?label=Followers\&style=social)
+![GitHub User's stars](https://img.shields.io/github/stars/emranrock?affiliations=OWNER\&style=social)
 
 ---
 
